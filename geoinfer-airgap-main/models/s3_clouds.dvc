@@ -1,0 +1,6 @@
+outs:
+- md5: 1657915756f6795737e4f164dd42afc6.dir
+  size: 391471531
+  nfiles: 14
+  hash: md5
+  path: s3_clouds
